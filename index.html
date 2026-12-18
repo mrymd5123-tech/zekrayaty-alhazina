@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d14">
+  <meta name="description" content="ذكرياتي الحزينة — مساحة صغيرة للصور والحكايات التي لا تُنسى.">
+  <title>ذكرياتي الحزينة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="memory-lock" id="memoryLock" role="dialog" aria-modal="true" aria-labelledby="lockTitle" aria-hidden="true">
+    <div class="lock-backdrop"></div>
+    <div class="lock-card">
+      <button class="lock-close" id="lockClose" type="button" aria-label="إغلاق">×</button>
+      <div class="lock-mark">✦</div>
+      <p class="lock-kicker">مساحة خاصة</p>
+      <h2 id="lockTitle">هذه الذكرى لها باب<br><em>والكود هو المفتاح</em></h2>
+      <p class="lock-copy">اكتب الكود الخاص بك لفتح الذكريات والرسالة الحزينة.</p>
+      <form id="lockForm" autocomplete="off">
+        <label for="memoryCode">الكود السري</label>
+        <div class="code-input-wrap">
+          <input id="memoryCode" name="code" type="password" inputmode="numeric" maxlength="4" placeholder="••••" aria-describedby="lockError" required>
+        </div>
+        <p class="lock-error" id="lockError" role="alert"></p>
+        <button class="unlock-button" type="submit">افتح المساحة <span>←</span></button>
+      </form>
+    </div>
+  </div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">✦</span> ذكرياتي الحزينة</a>
+    <nav>
+      <a href="#story">الحكاية</a><a href="#memories" data-lock-target>الذكريات</a><a href="#song">الأغنية</a>
+    </nav>
+    <button class="sound-hint" id="scrollSong" type="button">♪ اسمع الحكاية</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> أشياء لا تُحكى بسهولة</p>
+        <h1>ذكرياتي<br><em>الحزينة</em></h1>
+        <p class="hero-copy">في حاجات بتعدّي من قدام عينينا…<br>بس عمرها ما بتعدّي من جوانا.</p>
+        <a class="primary-link" href="#memories" data-lock-target>افتح صندوق الذكريات <b>↓</b></a>
+      </div>
+      <div class="hero-note">«مش كل سكوت معناه إننا نسينا»</div>
+      <div class="hero-index">01 <i>/</i> 03</div>
+    </section>
+
+    <section class="intro section" id="story">
+      <div class="section-kicker">01 — الحكاية</div>
+      <div class="intro-grid">
+        <h2>بعض اللحظات<br>بتفضل <em>عايشة</em>.</h2>
+        <div class="intro-text">
+          <p>المكان ده معمول علشان الذكريات اللي سابت علامة، واللحظات اللي مهما عدّى عليها وقت لسه ليها صوت جوانا.</p>
+          <p>مش لازم كل صورة يكون وراها كلام… ساعات الصورة وحدها بتحكي حكاية كاملة.</p>
+          <span class="signature">— من دفتر الأيام الصعبة</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="memories section private-section" id="memories" data-lock-section>
+      <div class="section-heading">
+        <div><div class="section-kicker">02 — صندوق الذكريات</div><h2>مساحة <em>للذكرى</em></h2></div>
+        <p>الصور الأصلية محفوظة على جهازك<br>ولن تُرفع مع هذه النسخة.</p>
+      </div>
+      <div class="photo-grid">
+        <figure class="photo-card tall"><div class="memory-art art-one" aria-hidden="true">✦</div><figcaption><span>ذكرى خاصة</span><b>لكل حكاية وقتها.</b></figcaption></figure>
+        <figure class="photo-card"><div class="memory-art art-two" aria-hidden="true">✧</div><figcaption><span>تفاصيل</span><b>أشياء تبقى في القلب.</b></figcaption></figure>
+        <figure class="photo-card"><div class="memory-art art-three" aria-hidden="true">☾</div><figcaption><span>لحظة</span><b>ومضت، وبقي معناها.</b></figcaption></figure>
+        <figure class="photo-card"><div class="memory-art art-four" aria-hidden="true">✦</div><figcaption><span>أثر جميل</span><b>لكل يوم حكاية.</b></figcaption></figure>
+        <figure class="photo-card wide"><div class="memory-art art-five" aria-hidden="true">✧</div><figcaption><span>مساحة للذكرى</span><b>المحتوى الشخصي غير موجود في النسخة المنشورة.</b></figcaption></figure>
+        <figure class="photo-card"><div class="memory-art art-six" aria-hidden="true">☾</div><figcaption><span>هدوء</span><b>لحظة من السكون.</b></figcaption></figure>
+        <figure class="photo-card"><div class="memory-art art-seven" aria-hidden="true">✦</div><figcaption><span>بداية جديدة</span><b>والأيام تمضي.</b></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="song-section" id="song">
+      <div class="song-inner">
+        <div class="section-kicker">04 — صوت الذكرى</div>
+        <div class="song-title"><span class="music-icon">♫</span><div><h2>القلب مات</h2><p>حوده بندق · ذكرى صوتية</p></div></div>
+        <p class="song-copy">الأغنية والملفات الصوتية الأصلية غير مضمّنة في النسخة المنشورة.</p>
+      </div>
+    </section>
+
+    <section class="closing private-section" id="closing" data-lock-section>
+      <div class="closing-mark">✧</div>
+      <p>مساحة خاصة</p>
+      <h2>الرسالة الأصلية<br><em>بقيت على جهازك.</em></h2>
+      <span>لا يحتوي هذا الموقع العام على الرسالة الشخصية.</span>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> ذكرياتي الحزينة</span><a href="#home">العودة للأعلى ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
