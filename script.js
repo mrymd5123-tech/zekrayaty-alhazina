@@ -28,6 +28,9 @@ const lockForm = document.getElementById("lockForm");
 const memoryCode = document.getElementById("memoryCode");
 const lockError = document.getElementById("lockError");
 const lockClose = document.getElementById("lockClose");
+const songPlayer = document.getElementById("songPlayer");
+const unlockSong = document.getElementById("unlockSong");
+const songStatus = document.getElementById("songStatus");
 let lockedDestination = "#memories";
 let unlocked = false;
 
@@ -60,6 +63,18 @@ document.querySelectorAll("[data-lock-target]").forEach((link) => {
 lockClose.addEventListener("click", closeLock);
 memoryLock.querySelector(".lock-backdrop").addEventListener("click", closeLock);
 
+unlockSong.addEventListener("play", () => {
+  songStatus.textContent = "الأغنية تعمل الآن.";
+});
+
+unlockSong.addEventListener("pause", () => {
+  if (!unlockSong.ended) songStatus.textContent = "الأغنية متوقفة مؤقتًا.";
+});
+
+unlockSong.addEventListener("error", () => {
+  songStatus.textContent = "تعذّر تحميل ملف الأغنية. يمكنك المحاولة مرة أخرى من زر التشغيل.";
+});
+
 lockForm.addEventListener("submit", (event) => {
   event.preventDefault();
   if (memoryCode.value === "3050") {
@@ -67,6 +82,14 @@ lockForm.addEventListener("submit", (event) => {
     document.querySelectorAll("[data-lock-section]").forEach((section) => {
       section.classList.remove("private-section");
     });
+    songPlayer.hidden = false;
+    songStatus.textContent = "جاري تشغيل الأغنية…";
+    const playRequest = unlockSong.play();
+    if (playRequest) {
+      playRequest.catch(() => {
+        songStatus.textContent = "لم يبدأ التشغيل تلقائيًا. اضغط تشغيل للاستماع.";
+      });
+    }
     closeLock();
     document.querySelector(lockedDestination)?.scrollIntoView({ behavior: "smooth" });
   } else {

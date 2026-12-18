@@ -9,3 +9,4 @@ assets/*
 *.png
 *.mp4
 *.mp3
+!assets/elalb_mat.mp3

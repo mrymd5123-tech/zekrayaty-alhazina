@@ -81,7 +81,16 @@
       <div class="song-inner">
         <div class="section-kicker">04 — صوت الذكرى</div>
         <div class="song-title"><span class="music-icon">♫</span><div><h2>القلب مات</h2><p>حوده بندق · ذكرى صوتية</p></div></div>
-        <p class="song-copy">الأغنية والملفات الصوتية الأصلية غير مضمّنة في النسخة المنشورة.</p>
+        <p class="song-copy">أدخل الكود الصحيح لبدء تشغيل الأغنية وفتح الرسالة.</p>
+        <div class="unlock-player" id="songPlayer" hidden>
+          <div class="track-art" aria-hidden="true">♫</div>
+          <div class="track-info"><strong>القلب مات</strong><span>حوده بندق</span></div>
+          <audio id="unlockSong" controls preload="none">
+            <source src="assets/elalb_mat.mp3" type="audio/mpeg">
+            متصفحك لا يدعم تشغيل الصوت.
+          </audio>
+          <p id="songStatus" role="status" aria-live="polite">جاري تشغيل الأغنية…</p>
+        </div>
       </div>
     </section>
 
