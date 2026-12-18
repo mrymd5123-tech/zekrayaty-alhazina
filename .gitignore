@@ -1,4 +1,9 @@
-assets/
+assets/*
+!assets/
+!assets/story-rain.svg
+!assets/story-letter.svg
+!assets/story-mirror.svg
+!assets/story-table.svg
 *.jpg
 *.jpeg
 *.png

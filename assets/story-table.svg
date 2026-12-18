@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">وحيد على المائدة</title>
+  <desc id="desc">شخص منعزل عند طرف مائدة طويلة في غرفة معتمة، بينما تظهر ظلال غير واضحة في الخلفية.</desc>
+  <defs>
+    <linearGradient id="room" x2="0" y2="1">
+      <stop stop-color="#18202a"/>
+      <stop offset=".64" stop-color="#28232a"/>
+      <stop offset="1" stop-color="#0e0e14"/>
+    </linearGradient>
+    <linearGradient id="table" x2="0" y2="1">
+      <stop stop-color="#765a4d"/>
+      <stop offset=".18" stop-color="#49383a"/>
+      <stop offset="1" stop-color="#211c22"/>
+    </linearGradient>
+    <radialGradient id="ceiling">
+      <stop stop-color="#d0a474" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#d0a474" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#room)"/>
+  <ellipse cx="594" cy="145" rx="340" ry="240" fill="url(#ceiling)"/>
+  <path d="M0 522h1200v278H0z" fill="#111218"/>
+  <path d="M0 542l1200-118v44L0 588z" fill="#101118"/>
+  <g opacity=".38" filter="url(#soft)" fill="#b9a7a0">
+    <ellipse cx="270" cy="342" rx="73" ry="24"/>
+    <ellipse cx="826" cy="325" rx="91" ry="28"/>
+    <ellipse cx="1000" cy="365" rx="72" ry="22"/>
+  </g>
+  <g fill="#15171d">
+    <path d="M202 271c-8-64 25-105 70-105 50 0 74 44 66 105l-18 25H223z"/>
+    <path d="M190 306c33-26 99-27 131 0l51 174H154z"/>
+    <path d="M767 263c-7-62 25-101 70-101s73 42 65 101l-21 26h-92z"/>
+    <path d="M753 300c33-24 98-24 128 0l49 175H705z"/>
+    <path d="M964 300c-5-54 21-88 59-88 42 0 63 38 55 88l-17 23h-78z"/>
+    <path d="M951 333c28-21 83-21 109 0l42 143H907z"/>
+  </g>
+  <path d="M333 494h584l-98 59H246z" fill="#19171d"/>
+  <path d="M257 491l-52 61h705l-93-61z" fill="url(#table)" stroke="#a88970" stroke-opacity=".4" stroke-width="4"/>
+  <path d="M321 549l-33 194m548-194 31 194" stroke="#33282b" stroke-width="27"/>
+  <g opacity=".8">
+    <path d="M624 451c-7-56 20-91 59-91s65 38 58 91l-17 22h-82z" fill="#10141a"/>
+    <path d="M614 482c29-22 81-22 109 0l37 83H579z" fill="#22252b"/>
+    <path d="M619 531l-11 105m101-105 25 105" fill="none" stroke="#17191f" stroke-width="22" stroke-linecap="round"/>
+  </g>
+  <path d="M92 510h114M1000 500h115" stroke="#b79475" stroke-opacity=".17" stroke-width="6"/>
+  <circle cx="574" cy="415" r="5" fill="#e2bb8a" opacity=".75"/>
+  <path d="M571 420v67" stroke="#e2bb8a" stroke-opacity=".25" stroke-width="3"/>
+  <rect width="1200" height="800" fill="#090a10" opacity=".16"/>
+</svg>

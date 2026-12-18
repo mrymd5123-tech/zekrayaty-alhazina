@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" role="img" aria-labelledby="title desc">
+  <title id="title">وحيد تحت المطر</title>
+  <desc id="desc">شخص جالس على مقعد في شارع ليلي ممطر، وأضواء المدينة بعيدة عنه.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#101c29"/>
+      <stop offset=".52" stop-color="#253542"/>
+      <stop offset="1" stop-color="#11131b"/>
+    </linearGradient>
+    <linearGradient id="street" x2=".2" y2="1">
+      <stop stop-color="#28313a"/>
+      <stop offset="1" stop-color="#090b11"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#e6bb82" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#e6bb82" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="rain" width="72" height="96" patternUnits="userSpaceOnUse" patternTransform="rotate(12)">
+      <path d="M12 0v48M48 30v54M66 4v26" stroke="#c8d7dc" stroke-opacity=".22" stroke-width="2"/>
+    </pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+  <rect width="800" height="1100" fill="url(#sky)"/>
+  <ellipse cx="145" cy="362" rx="190" ry="180" fill="#d79c68" opacity=".3" filter="url(#blur)"/>
+  <ellipse cx="655" cy="300" rx="145" ry="190" fill="#74a7b3" opacity=".2" filter="url(#blur)"/>
+  <g opacity=".75">
+    <circle cx="92" cy="322" r="13" fill="#ffd89b"/>
+    <circle cx="215" cy="276" r="9" fill="#f3c27f"/>
+    <circle cx="316" cy="380" r="11" fill="#cf6671"/>
+    <circle cx="608" cy="340" r="14" fill="#f1c885"/>
+    <circle cx="705" cy="247" r="8" fill="#9ad0d5"/>
+  </g>
+  <path d="M0 520h800v580H0z" fill="url(#street)"/>
+  <path d="M0 566c190-28 433-23 800 8" fill="none" stroke="#9bb5bd" stroke-opacity=".18" stroke-width="3"/>
+  <g opacity=".28" filter="url(#blur)">
+    <path d="M91 534h18l40 278H75z" fill="#f2bc78"/>
+    <path d="M310 540h20l-7 214h-16z" fill="#db6676"/>
+    <path d="M608 530h20l45 345h-35z" fill="#6ba6b7"/>
+  </g>
+  <path d="M92 575l-28 397M100 577l81 366M318 568l-16 369M624 567l54 404" stroke="#c3d2d6" stroke-opacity=".25" stroke-width="7"/>
+  <g fill="#e7c68f" opacity=".56">
+    <circle cx="91" cy="536" r="8"/><circle cx="321" cy="541" r="7"/><circle cx="617" cy="530" r="9"/>
+  </g>
+  <g stroke="#16171c" stroke-linecap="round">
+    <path d="M165 650h375" stroke-width="20"/>
+    <path d="M196 670l-15 196m300-196 20 196" stroke-width="14"/>
+    <path d="M151 656h405" stroke="#48464a" stroke-width="12"/>
+  </g>
+  <path d="M402 584c-5-51 26-87 67-84 39 2 62 37 54 84l-19 27-82-2z" fill="#101216"/>
+  <path d="M414 608c22-21 73-25 100 0l38 142-144 5-28-81z" fill="#15171c"/>
+  <path d="M414 638l-87 87 18 18 105-53m70-41 57 99-20 13-84-83" fill="none" stroke="#17191e" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M448 742l-20 142-85 76m147-216 61 128 49 75" fill="none" stroke="#111318" stroke-width="35" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M333 957l-34 25m300-14 38 22" stroke="#090a0e" stroke-width="28" stroke-linecap="round"/>
+  <path d="M0 1047c170-34 360-24 800 18" fill="none" stroke="#667983" stroke-opacity=".26" stroke-width="5"/>
+  <rect width="800" height="1100" fill="url(#rain)"/>
+  <rect width="800" height="1100" fill="#080a10" opacity=".17"/>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" role="img" aria-labelledby="title desc">
+  <title id="title">رسالة لم تُرسل</title>
+  <desc id="desc">وردة ذابلة ورسالة مفتوحة فوق مكتب بجوار نافذة ليلية ممطرة.</desc>
+  <defs>
+    <linearGradient id="room" x2="0" y2="1">
+      <stop stop-color="#18212b"/>
+      <stop offset=".55" stop-color="#28212a"/>
+      <stop offset="1" stop-color="#100e14"/>
+    </linearGradient>
+    <linearGradient id="wood" x2="0" y2="1">
+      <stop stop-color="#735849"/>
+      <stop offset=".15" stop-color="#4a3733"/>
+      <stop offset="1" stop-color="#20181a"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#e1d4bb"/>
+      <stop offset="1" stop-color="#a9967e"/>
+    </linearGradient>
+    <radialGradient id="lamp">
+      <stop stop-color="#e5b97d" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#e5b97d" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
+    <pattern id="drops" width="57" height="74" patternUnits="userSpaceOnUse" patternTransform="rotate(8)">
+      <path d="M12 3v32m28 10v24" stroke="#b8d0d5" stroke-opacity=".28" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1100" fill="url(#room)"/>
+  <ellipse cx="160" cy="360" rx="210" ry="260" fill="#c7835b" opacity=".2" filter="url(#soft)"/>
+  <rect x="75" y="115" width="650" height="555" rx="4" fill="#10151d" stroke="#716775" stroke-width="10"/>
+  <rect x="92" y="132" width="616" height="521" fill="#15232e"/>
+  <path d="M94 447c112-92 173-41 265-131 111-109 208-24 349-98v435H94z" fill="#202c39"/>
+  <g fill="#efc68b" opacity=".7">
+    <circle cx="177" cy="288" r="12"/><circle cx="277" cy="364" r="8"/><circle cx="548" cy="257" r="14"/><circle cx="630" cy="400" r="9"/>
+  </g>
+  <rect x="92" y="132" width="616" height="521" fill="url(#drops)"/>
+  <path d="M395 132v520M92 414h616" stroke="#73717a" stroke-width="9" opacity=".8"/>
+  <ellipse cx="573" cy="663" rx="270" ry="260" fill="url(#lamp)"/>
+  <path d="M0 716h800v384H0z" fill="url(#wood)"/>
+  <path d="M0 749c215 24 472 17 800-7M0 863c244-14 495 8 800-15M0 1023c247-19 529-11 800 12" fill="none" stroke="#c28c65" stroke-opacity=".16" stroke-width="4"/>
+  <g transform="rotate(-7 390 856)">
+    <rect x="211" y="748" width="390" height="258" rx="4" fill="#0b0a0c" opacity=".35"/>
+    <path d="M195 729h390v258H195z" fill="url(#paper)" stroke="#f0e5d2" stroke-opacity=".55" stroke-width="3"/>
+    <path d="M222 793h304M222 831h274M222 869h299M222 907h220" stroke="#796b61" stroke-opacity=".55" stroke-width="4"/>
+    <path d="M390 729v258" stroke="#8f8174" stroke-opacity=".24" stroke-width="2"/>
+  </g>
+  <path d="M624 941c-29-85-7-173 19-232" fill="none" stroke="#4f5b43" stroke-width="9"/>
+  <path d="M633 840c-58-19-74-58-51-81 28-28 63 13 51 81zm9-45c-5-61 25-90 49-72 24 17 5 54-49 72zm-1 75c44-36 79-31 81-2 2 30-42 41-81 2z" fill="#5a343a"/>
+  <path d="M618 705c-2-29 19-52 40-48 21 4 27 32 7 52-17 17-44 16-47-4z" fill="#a96c6c"/>
+  <path d="M621 707c13-23 30-35 45-36" fill="none" stroke="#d19a8b" stroke-width="4" opacity=".65"/>
+  <rect width="800" height="1100" fill="#0b0a0f" opacity=".12"/>
+</svg>
